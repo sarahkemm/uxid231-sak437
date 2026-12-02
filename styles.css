@@ -289,5 +289,5 @@ button {
 }
 
 button:hover {
-    background-color: var(--color-hover);
+    background-color: var(--color-text);
 }
