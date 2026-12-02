@@ -294,8 +294,8 @@ button {
 }
 
 button:hover {
-    background-color: var(--color-text);
-    color: var(--color-background);
+    background-color: grey;
+    color: white;
 }
 
 .heading-large {
