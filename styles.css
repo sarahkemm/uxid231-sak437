@@ -2,12 +2,14 @@
     --color-background: white;
     --color-text: black;
     --color-hover: grey;
+    --button-background: #f5f5f5;
     --font-size-small: 0.875rem;
     --font-size-medium: 1rem;
     --font-size-bodylarge: 28px;
     --font-size-btnlarge: 26px;
+    --font-size-btnsmall: 16px;
     --font-size-h1: 34px;
-    --font-size-h2: 1.5rem;
+    --font-size-hsmall: 19px;
     --space-base: 1rem;
 }
 
@@ -149,6 +151,7 @@ li {
     justify-content: center;
     width:100%;
     max-width: 1500px;
+    margin-bottom: 0;
 }
 
 .header-inner {
@@ -259,4 +262,32 @@ img {
     gap: 10px;
     max-width: 24px;
     max-height: 24px;
+    margin-bottom: 40px;
+}
+
+button {
+    background-color: var(--button-background);
+    color: var(--color-text);
+    border: none;
+    padding: 16px 26px;
+    font-size: var(--font-size-btnsmall);
+    letter-spacing: -.04em;
+}
+
+.my-work {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.hsmall {
+    font-size: var(--font-size-hsmall);
+    line-height: 1.2em;
+    letter-spacing: -.03em;
+}
+
+button:hover {
+    background-color: var(--color-hover);
 }
