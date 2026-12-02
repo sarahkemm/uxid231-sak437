@@ -3,13 +3,12 @@
     --color-text: black;
     --color-hover: grey;
     --button-background: #f5f5f5;
-    --font-size-small: 0.875rem;
-    --font-size-medium: 1rem;
     --font-size-bodylarge: 28px;
     --font-size-btnlarge: 26px;
     --font-size-btnsmall: 16px;
     --font-size-h1: 34px;
     --font-size-hsmall: 19px;
+    --font-size-hlarge: 60px;
     --space-base: 1rem;
 }
 
@@ -282,7 +281,7 @@ button {
     width: 100%;
 }
 
-.hsmall {
+.h-small {
     font-size: var(--font-size-hsmall);
     line-height: 1.2em;
     letter-spacing: -.03em;
@@ -291,4 +290,18 @@ button {
 button:hover {
     background-color: var(--color-text);
     color: var(--color-background);
+}
+
+.heading-large {
+    font-size: var(--font-size-hlarge);
+    line-height: 1em;
+    letter-spacing: -.05em;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+#port-work {
+    margin-top: 20px;
+    display: flex;
+    justify-content: right;
 }
