@@ -11,3 +11,4 @@ Allowed during development between check-ins; declare any AI tools you used in y
 
 Other resources:
 https://www.youtube.com/watch?v=ub5ngVE4yq0
+https://www.youtube.com/watch?v=gmI5nvzv170 for scrolling carousel of images
