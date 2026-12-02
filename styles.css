@@ -321,7 +321,7 @@ button:hover {
 
 .case-card {
     width: 100%;
-    aspect-ratio: 1/1;
+    height: 325px;
     object-fit: cover;
     background: linear-gradient(to top, #00000066, transparent);
 
