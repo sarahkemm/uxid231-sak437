@@ -16,6 +16,81 @@
     padding: 0;
 }
 
+body {
+}
+
+.carousel-slide {
+    width: 100%;
+    overflow-x: auto;
+    margin: 3em auto;
+    display: flex;
+    flex-direction: row;
+    gap: 1em;
+    scroll-behavior: smooth;
+    anchor-name: --carousel-slide;
+    scroll-snap-type: x mandatory;
+}
+
+.carousel-slide::-webkit-scrollbar {
+    display: none;
+}
+
+.carousel-slide::scroll-button(right) {
+    content: '>';
+    border: none;
+    background-color: #00000080;
+    font-size: 2rem;
+    color: white;
+    height: 48px;
+    width: 48px;
+    border-radius: 50%;
+    padding-bottom: .1em;
+    padding-top: .1em;
+    cursor: pointer;
+    position: fixed;
+    position-anchor: --carousel-slide;
+    position-area: right center;
+    translate: -15%;
+}
+
+.carousel-slide::scroll-button(left) {
+    content: '<';
+    border: none;
+    background-color: #00000080;
+    font-size: 2rem;
+    color: white;
+    height: 48px;
+    width: 48px;
+    border-radius: 50%;
+    padding-bottom: .1em;
+    padding-top: .1em;
+    cursor: pointer;
+    position: fixed;
+    position-anchor: --carousel-slide;
+    position-area: left center;
+    translate: 15%;
+}
+
+.carousel-slide::scroll-button(left):disabled {
+    opacity: 0.5;
+    cursor: auto;
+}
+
+.carousel-slide::scroll-button(right):disabled {
+    opacity: 0.5;
+    cursor: auto;
+}
+
+.card {
+    scroll-snap-align: start;
+    width: 400px;
+    height: 100%;
+    background-color: var(--color-background);
+    padding: 1em;
+    border-radius: 5%;
+    text-align: center;
+    align-content: center;
+}
 
 li {
     list-style: none;  
@@ -47,7 +122,7 @@ li {
 .hamburger {
     width: 24px;
     display: block;
-    curser: pointer;
+    cursor: pointer;
 }
 
 .hamburger-bar {
