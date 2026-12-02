@@ -8,7 +8,7 @@
     --font-size-btnsmall: 16px;
     --font-size-h1: 34px;
     --font-size-hsmall: 19px;
-    --font-size-hlarge: 60px;
+    --font-size-hlarge: 54px;
     --space-base: 1rem;
 }
 
@@ -239,6 +239,11 @@ li {
     }
 }
 
+footer {
+    margin-top: 40px;
+    margin-left: 20px;
+}
+
 
 a {
     text-decoration: none;
@@ -285,6 +290,7 @@ button {
     font-size: var(--font-size-hsmall);
     line-height: 1.2em;
     letter-spacing: -.03em;
+    font-weight: 500;
 }
 
 button:hover {
@@ -298,10 +304,31 @@ button:hover {
     letter-spacing: -.05em;
     margin-top: 40px;
     margin-bottom: 40px;
+    max-width: 400px;
 }
 
-#port-work {
+#right-h2 {
     margin-top: 20px;
     display: flex;
     justify-content: right;
+}
+
+.case-studies {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.case-card {
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    background: linear-gradient(to top, #00000066, transparent);
+
+}
+
+.about {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
 }
