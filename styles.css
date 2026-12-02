@@ -278,6 +278,15 @@ button {
     letter-spacing: -.04em;
 }
 
+#download-resume-btn {
+    background-color: var(--button-background);
+    color: var(--color-text);
+    border: none;
+    padding: 16px 26px;
+    font-size: var(--font-size-btnsmall);
+    letter-spacing: -.04em;
+}
+
 .my-work {
     display: flex;
     flex-direction: row;
@@ -294,6 +303,11 @@ button {
 }
 
 button:hover {
+    background-color: grey;
+    color: white;
+}
+
+#download-resume-btn:hover {
     background-color: grey;
     color: white;
 }
@@ -328,6 +342,20 @@ button:hover {
 }
 
 .about {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.resume-container {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.main-portfolio {
+    margin-top: 20px;
     display: flex;
     flex-direction: column;
     gap: 10px;
