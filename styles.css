@@ -54,7 +54,7 @@ h1 {
 .large {
     font-size: var(--font-size-bodylarge);
     line-height: 1em;
-    letter-spacing: -.02em;
+    letter-spacing: -.03em;
     margin-top: 20px;
     margin-bottom: 20px;
 }
