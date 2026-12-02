@@ -49,13 +49,13 @@ h1 {
     letter-spacing: -.05em;
     text-transform: uppercase;
     max-width: 200px;
-    margin-bottom: 20px;
 }
 
 .large {
     font-size: var(--font-size-bodylarge);
     line-height: 1em;
     letter-spacing: -.02em;
+    margin-top: 20px;
     margin-bottom: 20px;
 }
 
