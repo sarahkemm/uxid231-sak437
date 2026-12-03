@@ -308,6 +308,11 @@ button:hover {
     color: white;
 }
 
+button:focus-visble {
+    background-color: grey;
+    color: white;
+}
+
 #download-resume-btn:hover {
     background-color: grey;
     color: white;
