@@ -9,6 +9,7 @@
     --font-size-h1: 34px;
     --font-size-hsmall: 19px;
     --font-size-hlarge: 54px;
+    --font-size-case: 32px;
     --space-base: 1rem;
 }
 
@@ -359,4 +360,17 @@ button:hover {
     display: flex;
     flex-direction: column;
     gap: 10px;
+    margin-bottom: 40px;
+}
+
+.case-header {
+    margin-top: 20px;
+    font-size: var(--font-size-case);
+    letter-spacing: -.06em;
+    line-height: 0.9em;
+}
+
+.show-more {
+    display: flex;
+    justify-content: center;
 }
