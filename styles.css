@@ -6,6 +6,7 @@
     --font-size-bodylarge: 28px;
     --font-size-btnlarge: 26px;
     --font-size-btnsmall: 16px;
+    --font-size-bodysmall: 14px;
     --font-size-h1: 34px;
     --font-size-hsmall: 19px;
     --font-size-hlarge: 54px;
@@ -364,9 +365,11 @@ button:focus-visble {
     margin-top: 20px;
     display: flex;
     flex-direction: column;
-    gap: 10px;
-    margin-bottom: 40px;
+    gap: 20px;
+    margin-bottom: 20px;
 }
+
+
 
 .case-header {
     margin-top: 20px;
@@ -378,4 +381,11 @@ button:focus-visble {
 .show-more {
     display: flex;
     justify-content: center;
+    margin-top: 20px;
+}
+
+.small-h2 {
+    text-decoration: none;
+    font-weight: 300;
+    font-size: var(--font-size-bodysmall);
 }
