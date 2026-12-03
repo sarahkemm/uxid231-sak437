@@ -140,10 +140,6 @@ h1 {
     align-content: center;
 }
 
-li {
-    list-style: none;  
-}
-
 .header {
     height: 80px;
     border-bottom: 1px solid #ddd;
@@ -246,6 +242,14 @@ footer {
     margin-left: 20px;
 }
 
+ul {
+    padding-left: 20px;
+}
+
+ul.nav {
+    list-style: none;
+    padding-left: 0;
+}
 
 a {
     text-decoration: none;
@@ -369,8 +373,6 @@ button:focus-visble {
     margin-bottom: 20px;
 }
 
-
-
 .case-header {
     margin-top: 20px;
     font-size: var(--font-size-case);
@@ -385,7 +387,8 @@ button:focus-visble {
 }
 
 .small-h2 {
-    text-decoration: none;
     font-weight: 300;
     font-size: var(--font-size-bodysmall);
 }
+
+
